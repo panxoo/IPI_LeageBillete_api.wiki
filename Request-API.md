@@ -9,9 +9,9 @@ L'authentification de l'utilisateur
 * URL: https://localhost:7192/api/authentification/login
 * Type: POST
 * Body: {
-> > > > "UserName": "user nom",
-> > > > "Password": "user password"
-> > > > }
+"UserName": "user nom",
+"Password": "user password"
+}
 * Response: {
 > > > > "UserName": "user nom",
 > > > > "email": "user email",
